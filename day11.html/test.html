@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Multi-column List</title>
+  <style>
+    ul.languages {
+      list-style-type:circle;
+      column-count: 3;
+      column-gap: px;
+      max-width: 600px;
+      margin: 5px auto;
+      padding: 10px ;
+    }
+
+    ul.languages li {
+      padding: 8px ;
+      font-family: Arial, sans-serif;
+    }
+
+    @media (max-width: 600px) {
+      ul.languages {
+        column-count: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h2 style="text-align:center;">Programming Languages</h2>
+
+  <ul class="languages">
+    <li>Python</li>
+    <li>Java</li>
+    <li>C++</li>
+    <li>JavaScript</li>
+    <li>Go</li>
+    <li>Swift</li>
+    <li>PHP</li>
+    <li>Ruby</li>
+    <li>TypeScript</li>
+    <li>Kotlin</li>
+  </ul>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+
+nav{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+   
+}
+
+.leftDiv{
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    font-size: 25px;
+}
+
+#iconImg{
+    height: 34px;
+    width: 34px;
+    border-radius: 50%;
+}
+
+#abstract{
+    padding: 10px;
+    padding-top: 15px;
+     padding-bottom: 15px;
+    
+}
+
+#submitLink{
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 3px 10px ;
+    background-color: rgb(23, 23, 23);
+    
+}
+
+#signinLink{
+    background-color: rgb(43, 43, 199);
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    padding: 3px 14px;
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+.rightDiv{
+    display: flex;
+    align-items: center;
+}
